@@ -1,0 +1,54 @@
+/* Diseño general de la veterinaria */
+
+.root {
+    -fx-background-color: #FFF0F5;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+}
+
+/* Encabezado principal */
+
+.encabezado {
+    -fx-background-color: #AD4775;
+    -fx-background-radius: 12px;
+    -fx-padding: 16px;
+}
+
+/* Título principal */
+
+.titulo {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+/* Subtítulo */
+
+.subtitulo {
+    -fx-font-size: 13px;
+    -fx-text-fill: #FCE4EC;
+}
+
+/* Paneles del formulario y tabla */
+
+.panel {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-border-color: #EDC9D9;
+    -fx-border-radius: 12px;
+    -fx-padding: 15px;
+}
+
+/* Títulos secundarios */
+
+.titulo-seccion {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #AD4775;
+}
+
+/* Separadores */
+
+.separator .line {
+    -fx-border-color: #F8DCE7;
+}
